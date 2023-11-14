@@ -1,3 +1,5 @@
+
+![ntile](https://github.com/Bhawnatheexplorer84/sfguide-data-engineering-with-snowpark-python/assets/146433046/090a768e-4a78-4555-b188-83e5f7153176)
 𝐒𝐜𝐞𝐧𝐚𝐫𝐢𝐨: 𝐄𝐦𝐩𝐥𝐨𝐲𝐞𝐞 𝐒𝐚𝐥𝐚𝐫𝐲 𝐀𝐧𝐚𝐥𝐲𝐬𝐢𝐬. Suppose you have a DataFrame containing information about employees, including their departments, names, and salaries. You want to analyze the salary distribution and assign a quartile rank to each employee based on their salary.
 
 🧠 In this example, the ntile function is used to assign quartile ranks to employees based on their salaries. The num_buckets parameter is set to 3, indicating that we want to divide the data into 3 quartiles. The resulting DataFrame, df_with_quartile, will contain a new column, "quartile_rank," indicating the quartile rank assigned to each employee.
